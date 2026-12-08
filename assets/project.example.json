@@ -11,9 +11,40 @@
   "fps": 30,
   "visual_preset": "heirloom-scrapbook",
   "font_path": null,
-  "audio": {"path": null, "status": "missing", "confirmed_by": "", "notes": ""},
+  "audio": {
+    "path": "E:/example/project/music.m4a",
+    "status": "cleared",
+    "confirmed_by": "示例用户",
+    "notes": "示例占位，实际使用前必须确认音乐授权"
+  },
   "facts_file": "E:/example/project/facts.json",
   "storyboard_file": "E:/example/project/storyboard.json",
   "watermark_review_file": "E:/example/project/watermark-review.csv",
-  "media": []
+  "media": [
+    {
+      "id": "m001",
+      "path": "E:/example/source/example-portrait.jpg",
+      "kind": "image",
+      "usage": "still",
+      "watermark_status": "clean",
+      "duration": null
+    },
+    {
+      "id": "m002",
+      "path": "E:/example/source/example-clip.mp4",
+      "kind": "video",
+      "usage": "montage",
+      "watermark_status": "clean",
+      "duration": 3.0,
+      "sample_points": [0.0, 0.75, 1.5, 2.25, 2.85]
+    },
+    {
+      "id": "m003",
+      "path": "E:/example/project/music.m4a",
+      "kind": "audio",
+      "usage": "audio",
+      "watermark_status": "unknown",
+      "duration": 12.0
+    }
+  ]
 }
