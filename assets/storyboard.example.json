@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "project_title": "示例家庭仪式主片",
+  "chapters": [
+    {"id": "ch01", "title": "第一章：初见", "narrative_goal": "用已核实事实开场"}
+  ],
+  "slides": [
+    {
+      "id": "s001",
+      "chapter_id": "ch01",
+      "kind": "still",
+      "duration": 4.0,
+      "image_path": "E:/example/source/placeholder.jpg",
+      "title": "示例标题",
+      "caption": "仅供结构演示",
+      "fact_ids": ["f001"],
+      "watermark_media_id": "m001",
+      "transition": "crossfade"
+    }
+  ]
+}

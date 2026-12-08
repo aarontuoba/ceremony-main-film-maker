@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project_name": "示例家庭仪式主片",
+  "event_type": "家庭纪念仪式",
+  "mode": "ceremony_main_film",
+  "source_dirs": ["E:/example/source"],
+  "work_dir": "E:/example/project/work",
+  "output_dir": "E:/example/project/outputs",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "visual_preset": "heirloom-scrapbook",
+  "font_path": null,
+  "audio": {"path": null, "status": "missing", "confirmed_by": "", "notes": ""},
+  "facts_file": "E:/example/project/facts.json",
+  "storyboard_file": "E:/example/project/storyboard.json",
+  "watermark_review_file": "E:/example/project/watermark-review.csv",
+  "media": []
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "f001",
+      "value": "示例宝宝一岁",
+      "source_type": "user_confirmed",
+      "source_ref": "示例对话",
+      "status": "verified",
+      "allowed_usage": ["narration", "caption"]
+    }
+  ]
+}

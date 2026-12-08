@@ -1,0 +1,2 @@
+media_id,path,kind,usage,auto_result,suspected_regions,sample_paths,human_decision,approval_type,confirmed_by,confirmed_at,notes,preserve_original_watermark
+m001,E:/example/source/placeholder.jpg,image,still,manual_sample_required,none,E:/example/review/watermarks/samples/m001-001.jpg,unknown,,,,,no
